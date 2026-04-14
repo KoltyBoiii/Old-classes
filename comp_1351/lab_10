@@ -1,0 +1,39 @@
+#import dudraw
+
+#def main(): 
+
+    #x = 1/20
+    #y = 1 - 1/20
+    #dudraw.set_canvas_size(400, 400)
+    #for i in range(10):
+        #for j in range(i + 1):
+            #dudraw.circle(x, y, 1/10/2)
+            #dudraw.show(10)
+            #x += 1/10
+            #y -= 1/10
+
+    #dudraw.show(float('inf'))
+
+
+#if __name__ == "__main__":
+
+import dudraw
+
+def main(): 
+
+    x = 1/20
+    y = 1/20
+    dudraw.set_canvas_size(400, 400)
+    for i in range(10):
+        for j in range(10 - i):
+            dudraw.circle(x, y, 1/10/2)
+            dudraw.show(10)
+            y += 1/10
+        y = 1/10/2
+        x += 1/10
+
+    dudraw.show(float('inf'))
+
+
+if __name__ == "__main__":
+    main()

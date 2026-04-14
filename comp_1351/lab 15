@@ -1,0 +1,41 @@
+import random
+
+def main():
+    words = []
+    passwords = []
+    text = ''
+    user_int = int(input("How many words do you need in your password? "))
+    with open("usa.txt", 'r') as a_file:
+        for line in a_file:
+            strip_line = line.strip()
+            words.append(strip_line)
+    for i in range(user_int):
+        passwords.append(words[random.randint(0, 61000)])
+    for i in range(len(passwords)):
+        passwords[i].capitalize()
+        text = text + passwords[i].capitalize()
+
+    print(passwords)
+    print(text)
+
+
+
+
+if __name__ == "__main__":
+    main()
+    # def main():
+    # popular_f = []
+    # popular_m = []
+    # try:
+    #     with open("names_data/yob2006.txt", 'r') as a_file:
+    #         for line in a_file:
+    #             split_line = line.strip().split(',')
+    #             if len(popular_f) < 5 and split_line[1].lower() == 'f':
+    #                 popular_f.append(split_line[0])
+    #             if len(popular_m) <5 and split_line[1].lower() == 'm':
+    #                 popular_m.append(split_line[0])
+        
+    #     print(f"most popular f names: {popular_f}")
+    #     print(f"most popular m names: {popular_m}")
+    # except FileNotFoundError:
+    #     print("File does not exist")

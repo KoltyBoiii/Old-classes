@@ -1,0 +1,54 @@
+import dudraw
+
+def main():
+
+    #create the background
+    dudraw.clear(dudraw.BLACK)
+    dudraw.set_pen_width(1/10/2/2)
+    dudraw.set_pen_color(dudraw.GRAY)
+    dudraw.line(0, 0, 1, 0)
+    dudraw.line(0, 0, 0, 1)
+    dudraw.line(1, 1, 0, 1)
+    dudraw.line(1, 1, 1, 0)
+#create variables to change for the lines
+    x1 = 0.1
+    y1 = 1
+    x2 = 0.1
+    y2 = 0
+#create the gray lines
+    for i in range(7):
+        for j in range(7):
+            dudraw.line(x1, y1, x2, y2)
+            x1 += 0.1
+            x2 += 0.1
+    x3 = 0
+    y3 = 0.1
+    x4 = 1
+    y4 = 0.1
+    for i in range(7):
+        for j in range(7):
+            dudraw.line(x3, y3, x4, y4)
+            y3 += 0.1
+            y4 += 0.1
+    #variables for the white circles
+    xcir = 0.1
+    ycir = 0.1
+    #change circle color to white
+    dudraw.set_pen_color(dudraw.WHITE)
+    #create the circles
+    for i in range(9):
+        for j in range(9):
+            dudraw.filled_circle(xcir, ycir, 1/10/2/2/2)
+            xcir += 0.1
+        ycir += 0.1
+        xcir = 0.1
+
+            
+            
+            
+                
+
+
+    dudraw.show(float('inf'))
+if __name__ == "__main__":
+    main()

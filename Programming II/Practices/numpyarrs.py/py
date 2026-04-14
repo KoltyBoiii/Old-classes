@@ -1,0 +1,57 @@
+import numpy as np 
+import random
+import time
+
+
+
+
+def insertion_sort(arr):
+    for pass_count in range(0, arr.size - 1):
+        i = pass_count + 1
+        while (arr[i] < arr[i - 1] and i > 0):
+            temp = arr[i - 1]
+            arr[i - 1] = arr[i]
+            arr[i] = temp
+            i -= 1
+    return arr
+
+def main():
+    arr1 = np.array([i for i in range(4000)])
+    np.random.shuffle(arr1)
+    # print(insertion_sort(arr1))
+    
+    arr2 = np.array([i for i in range(4000)])
+    for _ in range(10):
+        i = random.randint(0,3999)
+        j = random.randint(0,3999)
+        arr2[i], arr2[j] = arr2[j], arr2[i]
+    # print(insertion_sort(arr2))
+
+    arr3 = np.array([1])
+    # print(insertion_sort(arr3))
+
+    arr4 = np.array([])
+    # print(insertion_sort(arr4))
+
+    # arr5 = np.array([i for i in range(4000)])
+    # np.random.shuffle(arr5)
+    # start = time.time()
+    # insertion_sort(arr5)
+    # end = time.time()
+    # print(f'It took {end - start} seconds')
+
+
+    arr2 = np.array([i for i in range(4000)])
+    for _ in range(10):
+        i = random.randint(0,3999)
+        j = random.randint(0,3999)
+        arr2[i], arr2[j] = arr2[j], arr2[i]
+
+    start = time.time()
+    insertion_sort(arr2)
+    end = time.time()
+    print(f'It took {end - start} seconds')
+
+
+if __name__ == "__main__":
+    main()

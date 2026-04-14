@@ -1,0 +1,34 @@
+def main():
+    #establish a dictionary
+    card_score = {"Ace": 1, "Two": 2, "Three": 3,
+                  "Four": 4, "Five": 5, "Six": 6,
+                  "Seven": 7, "Eight": 8, "Nine": 9,
+                  "Ten": 10, "Jack": 10, "Queen": 10, "King": 10}
+
+
+    hand = ["Seven", "Four", "Ace"]
+    score = 0
+    for card in hand:
+        score += card_score[card]
+    if score > 21 and "Ace" in hand:
+        score -= 10
+
+    #add joker with value 12 to card_score
+    card_score["Joker"] = 12
+
+
+    #create a dictionary for word definition and add 3 definitions to it
+
+    word = dict([('Dog', 'Domesticated canine'), ('Cat', 'small feline'), ('hat', 'headwear')])
+    word['Hat'] = word['hat']
+    del word['hat']
+    
+    try:
+        print(word['Hat'])
+    except KeyError:
+        print("lowercase")
+
+
+if __name__ == "__main__":
+    main()
+

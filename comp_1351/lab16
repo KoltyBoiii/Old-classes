@@ -1,0 +1,40 @@
+def main():
+    month_number = {'january': 1, 'february': 2, 'march': 3,
+                    'april': 4, 'may': 5, 'june': 6,
+                    'july': 7, 'august': 8, 'september': 9,
+                    'october': 10, 'november': 11, 'december': 12}
+    month_length = {'january': 31, 'february': 28, 'march': 31,
+                    'april': 30, 'may': 31, 'june': 30,
+                    'july': 31, 'august': 31, 'september': 30,
+                    'october': 31, 'november': 30, 'december': 31}
+    
+    # assert month_number['january']==1 and month_number['february']==2 and month_number['march']==3, 'Error in first quarter month numbers'
+    # assert month_number['april']==4 and month_number['may']==5 and month_number['june']==6, 'Error in second quarter month numbers'
+    # assert month_number['july']==7 and month_number['august']==8 and month_number['september']==9, 'Error in third quarter month numbers'
+    # assert month_number['october']==10 and month_number['november']==11 and month_number['december']==12, 'Error in fourth quarter month numbers'
+    # assert len(month_number)==12, "There should be 12 months in month_name"
+    # assert month_length['january']==31 and month_length['february']==28 and month_length['march']==31, 'Error in first quarter month lengths'
+    # assert month_length['april']==30 and month_length['may']==31 and month_length['june']==30, 'Error in second quarter month lengths'
+    # assert month_length['july']==31 and month_length['august']==31 and month_length['september']==30, 'Error in third quarter month lengths'
+    # assert month_number['october']==10 and month_length['november']==30 and month_length['december']==31, 'Error in fourth quarter month lengths'
+    # assert len(month_number)==12, "There should be 12 months in month_length"
+    # print("All tests passed")
+
+
+
+
+    month_name = input("What is the name of the month? ")
+    if month_name not in month_number:
+        print("Invalid month name")
+    month_day = int(input("What day of the month is it? "))
+
+    if month_day <= 0 or month_day > month_length[month_name]:
+        print("Invalid day of this month.")
+    else:
+        print(f"The date is {month_number[month_name]}/{month_length[month_name]}")
+
+
+
+
+if __name__ == "__main__":
+    main()

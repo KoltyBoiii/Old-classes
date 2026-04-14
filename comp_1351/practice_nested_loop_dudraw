@@ -1,0 +1,25 @@
+import dudraw
+
+def main(): 
+
+    x = 1/20
+    y = 1/20
+    dudraw.set_canvas_size(400, 400)
+    for i in range(10):
+        for j in range(10):
+            dudraw.filled_square(x, y, 1/10/2)
+            if (i + j) % 2 == 0:
+                dudraw.set_pen_color(dudraw.PINK)
+            else:
+                dudraw.set_pen_color(dudraw.ORANGE)
+            dudraw.filled_square(x, y, 1/10/2)
+            dudraw.show(10)
+            y += 1/10
+        y = 1/10/2
+        x += 1/10
+
+    dudraw.show(float('inf'))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,24 @@
+from random import randint
+from random import seed
+def main():
+
+    seed(23)
+    a_list = []
+    for row in range(10):
+        a_list.append([])
+        for col in range(5):
+            a_list[row].append(randint(10, 90))
+    print(a_list)
+    x = 0
+    for row in a_list: #[47, 20, 12, 85, 49]
+        for col in row:
+            x += col
+    print(x)
+        # for col in range(row):
+        #     x += row[col]
+        #print(x)
+
+
+
+if __name__ == "__main__":
+    main()

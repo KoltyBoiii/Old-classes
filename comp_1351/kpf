@@ -1,0 +1,54 @@
+
+
+
+
+def positive_negative(list):
+    negative = False
+    positive = False
+    
+    for value in list:
+        if value[0] < 0 and value[1] > 0:
+            return True
+        elif value[1] < 0 and value[0] > 0:
+            return True
+        
+    return False
+#2 def change_of_sign(some_list: list):
+#     positive = False
+#     negative = False
+#     for value in some_list:
+#         if value < 0:
+#             negative = True
+#         if value > 0:
+#             positive = True
+#         if negative == True and positive  == True:
+#             return True
+        
+#     return False
+        
+
+def main():
+
+#     some_list = [6, 4, 3, 8, 23, -24]
+#     print(change_of_sign(some_list))
+
+    list = [(2, 6), (4, -6), (2, 8)]
+    print(list)
+    print(positive_negative(list))
+    
+    #1 list = [0, 1, 2]
+    # list2 = [1, 2, 3]
+    # list3 = []
+    # if 0 in list or list2:
+    #     print(f'0 is in the list {list}')
+    # if 0 not in list or list2:
+    #     print(f'0 is not in the list {list2}')
+    # if list or list2 or list3 == 0:
+    #     print(f'not enough values in list {list3}')
+
+        
+
+
+
+if __name__ == "__main__":
+    main()

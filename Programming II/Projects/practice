@@ -1,0 +1,18 @@
+from vroegindewey_project3pt1_sandgame import *
+
+
+def main():
+    world = create_world(10, 10)
+    world[0][0] = 1
+    world.reverse()
+    #print_2d(world)
+    print(world[0])
+
+
+
+
+
+
+
+if __name__ == "__main__":
+    main()

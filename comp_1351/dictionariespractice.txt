@@ -1,0 +1,123 @@
+from random import randint
+
+def main():
+
+    # HIGHEST_POINT = dict([
+    # ("AK", {"Peak":"Mount McKinley", "Elevation":20320, "Location":(63.07, 151.005)}),
+    # ("AL", ("Cheaha Mtn", 2413, 33.486, 85.809)),
+    # ("AR", ("Magazine Mountain (Signal Hill)", 2753, 35.167, 93.645)),
+    # ("AZ", ("Humphreys Peak", 12637, 35.346, 111.678)),
+    # ("CA", ("Mount Whitney", 14505, 36.579, 118.292)),
+    # ("CO", ("Mount Elbert", 14440, 39.118, 106.445)),
+    # ("CT", ("South Mt Frissell", 2380, 42.05, 73.483)),
+    # ("DE", ("Ebright Azimuth", 448, 39.838, 75.519)),
+    # ("FL", ("Britton Hill", 345, 30.987, 86.282)),
+    # ("GA", ("Brasstown Bald", 4783, 34.874, 83.811)),
+    # ("HI", ("Mauna Kea", 13803, 19.821, 155.468)),
+    # ("IA", ("Hawkeye Point", 1670, 43.46, 95.709)),
+    # ("ID", ("Borah Peak", 12668, 44.138, 113.781)),
+    # ("IL", ("Charles Mound", 1235, 42.504, 90.24)),
+    # ("IN", ("Hoosier High Point", 1257, 40.0, 84.851)),
+    # ("KS", ("Mount Sunflower", 4039, 39.022, 102.037)),
+    # ("KY", ("Black Mountain", 4145, 36.914, 82.894)),
+    # ("LA", ("Driskill Mountain", 535, 32.425, 92.896)),
+    # ("MA", ("Mt Greylock", 3487, 42.637, 73.166)),
+    # ("MD", ("Backbone Mtn (Hoye-Crest)", 3360, 39.238, 79.485)),
+    # ("ME", ("Mount Katahdin (Baxter Peak)", 5266, 45.904, 68.921)),
+    # ("MI", ("Mount Arvon", 1979, 46.756, 88.155)),
+    # ("MN", ("Eagle Mountain", 2301, 47.898, 90.56)),
+    # ("MO", ("Taum Sauk Mountain", 1772, 37.571, 90.729)),
+    # ("MS", ("Woodall Mtn", 807, 34.788, 88.242)),
+    # ("MT", ("Granite Peak", 12807, 45.163, 109.807)),
+    # ("NE", ("Panorama Point", 5424, 41.008, 104.031)),
+    # ("NC", ("Mt Mitchell", 6684, 35.765, 82.265)),
+    # ("ND", ("White Butte", 3506, 46.387, 103.302)),
+    # ("NH", ("Mount Washington", 6288, 44.271, 71.303)),
+    # ("NJ", ("High Point", 1803, 41.321, 74.661)),
+    # ("NM", ("Wheeler Peak", 13167, 36.557, 105.417)),
+    # ("NV", ("Boundary Peak", 13143, 37.846, 118.351)),
+    # ("NY", ("Mt Marcy", 5343, 44.113, 73.924)),
+    # ("OH", ("Campbell Hill", 1549, 40.37, 83.72)),
+    # ("OK", ("Black Mesa", 4975, 36.932, 102.998)),
+    # ("OR", ("Mt Hood", 11248, 45.373, 121.696)),
+    # ("PA", ("Mount Davis", 3205, 39.786, 79.177)),
+    # ("RI", ("Jerimoth Hill", 808, 41.85, 71.779)),
+    # ("SC", ("Sassafras Mtn", 3551, 35.065, 82.777)),
+    # ("SD", ("Harney Peak", 7242, 43.866, 103.531)),
+    # ("TN", ("Clingmans Dome", 6643, 35.563, 83.498)),
+    # ("TX", ("Guadalupe Peak", 8751, 31.891, 104.861)),
+    # ("UT", ("Kings Peak", 13518, 40.766, 110.378)),
+    # ("VA", ("Mt Rogers", 5711, 36.66, 81.545)),
+    # ("VT", ("Mount Mansfield (The Chin)", 4393, 44.544, 72.814)),
+    # ("WA", ("Mt Rainier (Columbia Crest)", 14410, 46.853, 121.76)),
+    # ("WI", ("Timms Hill", 1952, 45.451, 90.196)),
+    # ("WV", ("Spruce Knob", 4863, 38.7, 79.533)),
+    # ("WY", ("Gannett Peak", 13804, 43.184, 109.654))
+    # ])
+
+    # print(HIGHEST_POINT["FL"])
+    # print(HIGHEST_POINT["FL"][1])
+    # print(HIGHEST_POINT["FL"][2:])
+
+    # HIGHEST_POINT["DC"] = ("Fort Rhino", 409, 205.73, 74.98)
+
+    # print(HIGHEST_POINT["DC"])
+
+    # print(HIGHEST_POINT["AK"]["Peak"])
+    # print(HIGHEST_POINT["AK"]["Location"])
+
+
+
+
+
+    #create a dictionary of names with random phonenumber
+    # #list of randomly generated names
+    # names_list = ["Keily Mathis",
+    #             "Alisha Duran",
+    #             "Gretchen", 
+    #             "Van Fry",
+    #             "Marcella Robison",
+    #             "Adyson Felton",
+    #             "Magnus Jewell",
+    #             "Luciano Leal",
+    #             "Krew Temple",
+    #             "Chance Chamberlain",
+    #             "Romina Xiong",
+    #             "Adina Looney",
+    #             "Ayush Beal",
+    #             "Finnley Broussard",
+    #             "Robbie Donahue",
+    #             "Titan Connelly",
+    #             "Faris Kenney",
+    #             "Kimber Murphy",
+    #             "Cecil Rossi",
+    #             "Elvin Quinn"]
+    
+    # phone_number = {}
+    # for name in names_list:
+    #     phone_number[name] = (f"{randint(0,999)}-{randint(0,999)}-{randint(0,9999)}")
+
+    # print(phone_number)
+
+    # print(phone_number["Robbie Donahue"])
+    # for name in phone_number:
+    #     print(name)
+    # for num in phone_number:
+    #     print(num)
+
+        largest_cities = {"Alabama" : ["Huntsville","Montgomery", "Birmingham", "Mobile", "Tuscaloosa"],
+                    "Alaska": ["Anchorage","Juneau","Fairbanks","Wasilla","Sitka"],
+                    "American Samoa" : ["Tafuna","Nu'uuli", "Pago Pago","Ili'ili", "Pava'ia'i"],
+                    "Arizona" : ["Phoenix","Tucson","Mesa","Chandler", "Scottsdale"],
+                    "Arkansas" :["Little Rock","Fayetteville","Fort Smith","Springdale", "Jonesboro"],
+                    "California" : ["Los Angeles","San Diego","San Jose","San Francisco", "Fresno"],
+                    "Colorado" : ["Denver", "Colorado Springs", "Aurora", "Lakewood"]
+                    }
+        
+        largest_cities["Missouri"] = ["Kansas City", "St.Louis", "Springfield"]
+        largest_cities["Missouri"].append("Columbia")
+
+        print(largest_cities["Missouri"])
+
+if __name__ == "__main__":
+    main()

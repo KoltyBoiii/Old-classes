@@ -1,0 +1,13 @@
+def main():
+
+    my_string = "apple,banana,orange,grape"
+
+    my_list = my_string.split(',')
+
+
+    print(my_list[0])
+    print(my_string)
+
+
+if __name__ == "__main__":
+    main()

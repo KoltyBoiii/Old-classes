@@ -1,0 +1,27 @@
+import dudraw
+
+def main():
+    
+    dudraw.set_canvas_size(400, 400)
+    prev_x = 0.5
+    prev_y = 0.5
+    while True:
+        #dudraw.clear()
+        #animation
+        #detect if the mouse is being dragged
+        if dudraw.mouse_dragged():
+            #draw a line from the current mouse location to the prev
+            dudraw.line(dudraw.mouse_x(), dudraw.mouse_y(), prev_x, prev_y)
+            #update previous location
+            prev_x = dudraw.mouse_x()
+            prev_y = dudraw.mouse_y()
+
+        #if the mouse is not being dragged, reset previous location
+        if not dudraw.mouse_dragged():
+            prev_x = dudraw.mouse_x()
+            prev_y = dudraw.mouse_y()
+        dudraw.show(50)
+
+
+if __name__=="__main__":
+    main()

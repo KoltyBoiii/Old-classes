@@ -1,0 +1,64 @@
+import random
+
+
+
+def main():
+
+    some_list = [3, 1, 4, 2, 6, 8]
+    r = 0
+    for i in range(len(some_list)):
+        if i % 2 == 0:
+            r += some_list[i] ** 2
+
+
+    s = some_list[0] + some_list[1]
+    print(s)
+
+    some_list[2] += 5
+    print(some_list)
+
+    print(some_list[5])
+    print(some_list[-1])
+    print(some_list[len(some_list) - 1])
+
+    other_list = []
+    x = 0
+    random.seed(1)
+    while len(other_list) < 20:
+        other_list.append(random.randint(0, 100))
+    print(other_list)
+
+    for i in range(len(other_list)):
+        if other_list[i] % 2 == 0:
+            other_list[i] *= 2
+        else:
+            other_list[i] -= 5
+    print(other_list)
+    print(other_list[15:20])
+    print(other_list[5:])
+    print(other_list[len(other_list)-5:])
+    print(other_list[-5:])
+
+    print(other_list[4::2])
+    print(other_list[::-1])
+    print(other_list[:5:-1]) 
+
+
+    xlist = [1, 2, 3, 4, 5]
+    print(xlist[1::2])
+    print(xlist[::2])
+    print(xlist[1:2])
+
+    l = [2,5,1,9,13,8,12]
+    print(l[2:5])
+
+
+    primes = [2, 5, 7, 11, 13, 17, 19]
+    answer = 1
+    for num in primes:
+        answer = answer * num
+    print(answer)
+
+
+if __name__ == "__main__":
+    main()

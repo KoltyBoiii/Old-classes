@@ -1,0 +1,27 @@
+import dudraw
+from random import random
+dudraw.set_canvas_size(800,400)
+# set a scale according to pixels
+dudraw.set_x_scale(0,800)
+dudraw.set_y_scale(0,400)
+# make 2000 randomly-placed squares:
+
+y = 350
+y2 = 300
+for i in range(4000):
+    
+    y = 350
+    y2 = 300
+    x_position = random()*800
+    y_position = random()*400
+    if y_position > 200 and x_position < 400:
+        dudraw.set_pen_color_rgb(0, 40, 145)
+    elif y_position < y2 and y_position > y:
+        dudraw.set_pen_color(dudraw.WHITE)
+    else:
+        dudraw.set_pen_color_rgb(191,10,48) # blood red
+    dudraw.filled_square(x_position, y_position, 10)
+    y -= 50
+    y2 -= 50
+    dudraw.show(10)
+dudraw.show(float('inf'))

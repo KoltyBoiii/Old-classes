@@ -1,0 +1,21 @@
+import dudraw
+
+def main():
+
+    count = int(input("How many rectangles do you want: "))
+    dudraw.set_canvas_size(1000, 1000)
+    x = 0.05
+    y = 0.05
+    for i in range(count):
+        dudraw.filled_rectangle(x, y, 0.05, 0.05)
+        x += 0.05
+        y += 0.05
+
+        
+
+
+
+    dudraw.show(float('inf'))
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,11 @@
+def main():
+
+    x = 7
+    y = 6
+
+    z = 1/x - 1/y
+    print(z)
+
+
+if __name__ == "__main__":
+    main()
